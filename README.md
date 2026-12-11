@@ -15,5 +15,8 @@ Before AI, I spent 12+ years on frontend and full-stack products. So I care abou
 ## How I work
 Agents write most of my code. I set the direction, review every change, and keep evals around anything that talks to users.
 
+## Now
+Open to Senior AI Engineer roles. Remote from Brazil (UTC-3).
+
 ## Find me
 [LinkedIn](https://www.linkedin.com/in/igorgottschalg) · I write about AI agents in production every week.
